@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autoench",
+  "version": "1.0.0",
+  "name": "Auto Zaczarowanie",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autoench.AutoEnch"] },
+  "mixins": ["autoench.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
